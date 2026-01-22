@@ -7,6 +7,7 @@ import com.model.CurrentAccount;
 import com.model.Customer;
 import com.model.SavingsAccount;
 public class BankingManagementSystem {
+	
 	Map<String, Customer> customers = new LinkedHashMap<String, Customer>();
 	Map<String, Account> accounts = new LinkedHashMap<String, Account>();
 	public void createCustomer(String id, String name) {
